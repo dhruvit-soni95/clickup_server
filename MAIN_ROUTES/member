@@ -1,0 +1,4 @@
+GET    /api/projects/:id/members
+POST   /api/projects/:id/members
+PUT    /api/projects/:id/members/:memberId
+DELETE /api/projects/:id/members/:memberId

@@ -1,0 +1,3 @@
+POST   /api/projects/:id/columns
+PUT    /api/columns/:id
+DELETE /api/columns/:id

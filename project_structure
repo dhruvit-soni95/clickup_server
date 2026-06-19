@@ -1,0 +1,35 @@
+backend/
+│
+├── src/
+│   ├── config/
+│   │      mongo.js
+│   │
+│   ├── middleware/
+│   │      auth.js
+│   │
+│   ├── models/
+│   │      User.js
+│   │      Project.js
+│   │      ProjectMember.js
+│   │      Column.js
+│   │      Card.js
+│   │
+│   ├── controllers/
+│   │      authController.js
+│   │      projectController.js
+│   │      memberController.js
+│   │      columnController.js
+│   │      cardController.js
+│   │
+│   ├── routes/
+│   │      authRoutes.js
+│   │      projectRoutes.js
+│   │      memberRoutes.js
+│   │      columnRoutes.js
+│   │      cardRoutes.js
+│   │
+│   ├── app.js
+│   └── server.js
+│
+├── package.json
+└── .env

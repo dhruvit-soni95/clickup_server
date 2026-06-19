@@ -1,0 +1,16 @@
+POST   /api/cards
+GET    /api/cards/:id
+PUT    /api/cards/:id
+DELETE /api/cards/:id
+
+POST   /api/cards/:id/comment
+DELETE /api/cards/:id/comment/:commentId
+
+POST   /api/cards/:id/subtask
+PUT    /api/cards/:id/subtask/:subtaskId
+DELETE /api/cards/:id/subtask/:subtaskId
+
+POST   /api/cards/:id/attachment
+DELETE /api/cards/:id/attachment/:attachmentId
+
+PUT    /api/cards/:id/move
